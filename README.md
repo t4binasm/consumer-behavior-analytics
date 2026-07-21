@@ -1,13 +1,13 @@
-## ☕ Consumer Behavior Analytics & Marketing Psychology
+## ☕ Consumer Behavior Analytics & Marketing Psychology (Academic Lab Work)
 
 ### 🎯 Overview
-This project applies comprehensive exploratory data analysis (EDA) and inferential statistical methods on a Starbucks Consumer Satisfaction Survey dataset using Python. It covers statistical concepts including Pearson/Spearman correlation, box plots, effect sizes, and hypothesis testing. Developed during my academic coursework for "Data Science and Big Data Analytics" (Grade A).
+This repository contains a completed academic practical module focused on applying exploratory data analysis (EDA) and inferential statistics to a Starbucks Consumer Satisfaction Survey dataset using Python. This structured lab work was completed as part of the "Data Science and Big Data Analytics" course, in which I achieved a Grade A.
 
 ### 🧠 Psychological Relevance & Application
-Understanding customer retention, brand satisfaction, and purchasing habits is a core domain of **Consumer Psychology** and **Marketing Behavioral Science**. Instead of relying on traditional menu-driven software, this project demonstrates how data science workflows can be used to clean, analyze, and test hypotheses on customer survey data. By evaluating correlation metrics and effect sizes via Python (`scipy.stats`), this analysis provides actionable insights into user experiences and human decision-making in digital and retail environments.
+Understanding customer retention, brand satisfaction, and purchasing habits is a core domain of **Consumer Psychology**. This module serves as a foundational benchmark, demonstrating my ability to transition traditional psychological research methods (like hypothesis testing, Pearson/Spearman correlation, and effect sizes) into a Python-based syntax environment (`scipy.stats` and `pandas`) rather than relying on menu-driven software like SPSS.
 
-### 🛠️ Tech Stack & Skills
+### 🛠️ Tech Stack & Skills Trained
 * **Language:** Python
-* **Environment:** Google Colab
-* **Libraries:** Pandas, NumPy, Seaborn, Matplotlib, SciPy (Stats)
-* **Core Methodologies:** Quantitative research methods, hypothesis testing, correlation analysis (Pearson & Spearman), effect size calculation, descriptive summary statistics.
+* **Environment:** Google Colab (Academic Environment)
+* **Libraries Used:** Pandas, NumPy, Seaborn, Matplotlib, SciPy (Stats)
+* **Core Methodologies:** Hypothesis testing, correlation metrics, data profiling, summary statistics.
